@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balloon Pop Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BALLOON POP FRENZY</h1>
+            <div class="tagline">Pop as many balloons as you can before time runs out!</div>
+        </header>
+        
+        <div class="game-info">
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-value" id="score">0</div>
+                    <div class="stat-label">SCORE</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="timeLeft">60</div>
+                    <div class="stat-label">TIME LEFT</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="level">1</div>
+                    <div class="stat-label">LEVEL</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="balloonsPopped">0</div>
+                    <div class="stat-label">POPPED</div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="startBtn">
+                    <i class="fas fa-play"></i> START
+                </button>
+                <button id="pauseBtn">
+                    <i class="fas fa-pause"></i> PAUSE
+                </button>
+                <button id="resetBtn">
+                    <i class="fas fa-redo"></i> RESET
+                </button>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+            <div class="game-over" id="gameOverScreen">
+                <h2>GAME OVER!</h2>
+                <div class="final-score">Your Score: <span id="finalScore">0</span></div>
+                <button id="playAgainBtn">
+                    <i class="fas fa-play-circle"></i> PLAY AGAIN
+                </button>
+            </div>
+            <div class="level-up" id="levelUpText">LEVEL UP!</div>
+        </div>
+        
+        <div class="balloon-types">
+            <div class="balloon-type">
+                <div class="balloon-sample red-balloon"></div>
+                <div class="balloon-points">+10 pts</div>
+            </div>
+            <div class="balloon-type">
+                <div class="balloon-sample blue-balloon"></div>
+                <div class="balloon-points">+15 pts</div>
+            </div>
+            <div class="balloon-type">
+                <div class="balloon-sample green-balloon"></div>
+                <div class="balloon-points">+20 pts</div>
+            </div>
+            <div class="balloon-type">
+                <div class="balloon-sample yellow-balloon"></div>
+                <div class="balloon-points">+25 pts</div>
+            </div>
+            <div class="balloon-type">
+                <div class="balloon-sample purple-balloon"></div>
+                <div class="balloon-points">+50 pts</div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2>How to Play</h2>
+            <div class="instructions-list">
+                <div class="instruction-item">
+                    <i class="fas fa-mouse-pointer"></i>
+                    <span>Click on balloons to pop them and earn points</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-clock"></i>
+                    <span>You have 60 seconds to score as many points as possible</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>The game gets faster and more challenging each level</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-star"></i>
+                    <span>Purple balloons are rare but worth the most points!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
